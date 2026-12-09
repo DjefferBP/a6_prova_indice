@@ -20,7 +20,7 @@ class Estilos {
     color: Cores.texto,
   );
 
-  static const subTitulo = TextStyle(
+  static const subtitulo = TextStyle(
     fontSize: 13,
     color: Cores.textoSecundario,
   );
