@@ -1,19 +1,21 @@
-import 'package:c2_djeffer/pages/aprender_page.dart';
-import 'package:c2_djeffer/pages/inicio_page.dart';
-import 'package:c2_djeffer/pages/login_page.dart';
-import 'package:c2_djeffer/pages/perfil_page.dart';
-import 'package:c2_djeffer/pages/quiz_page.dart';
-import 'package:c2_djeffer/services/sessao.dart';
-import 'package:c2_djeffer/theme/cores.dart';
-import 'package:c2_djeffer/widgets/icone.dart';
-import 'package:c2_djeffer/widgets/navegacao.dart';
 import 'package:material_ui/material_ui.dart';
+
+import '../pages/aprender_page.dart';
+import '../pages/inicio_page.dart';
+import '../pages/login_page.dart';
+import '../pages/perfil_page.dart';
+import '../pages/quiz_page.dart';
+import '../services/sessao.dart';
+import '../theme/cores.dart';
+import 'icone.dart';
+import 'navegacao.dart';
 
 class LayoutPrincipal extends StatelessWidget {
   final int ativo;
   final Widget child;
   final Future<bool> Function()? antesDeNavegar;
-  const new({
+
+  const LayoutPrincipal({
     super.key,
     required this.ativo,
     required this.child,
@@ -42,9 +44,8 @@ class LayoutPrincipal extends StatelessWidget {
       WidgetsBinding.instance.addPostFrameCallback(
         (_) => irPara(context, const LoginPage()),
       );
-      return Scaffold(backgroundColor: Cores.fundo);
+      return const Scaffold(backgroundColor: Cores.fundo);
     }
-
     return Scaffold(
       backgroundColor: Cores.fundo,
       body: Row(
@@ -53,25 +54,20 @@ class LayoutPrincipal extends StatelessWidget {
             width: 190,
             color: Cores.petroleo,
             child: SafeArea(
-              child: SafeArea(
-                right: false,
-                child: ListView(
-                  padding: const EdgeInsets.symmetric(
-                    vertical: 20,
-                    horizontal: 12,
-                  ),
-                  children: [
-                    Padding(
-                      padding: const EdgeInsets.fromLTRB(4, 0, 4, 28),
-                      child: Image.asset(
-                        'assets/logo/logo_horizontal_fundo_escuro.png',
-                        height: 36,
-                        alignment: Alignment.centerLeft,
-                      ),
+              right: false,
+              child: ListView(
+                padding: const EdgeInsets.symmetric(vertical: 20, horizontal: 12),
+                children: [
+                  Padding(
+                    padding: const EdgeInsets.fromLTRB(4, 0, 4, 28),
+                    child: Image.asset(
+                      'assets/logo/logo_horizontal_fundo_escuro.png',
+                      height: 36,
+                      alignment: Alignment.centerLeft,
                     ),
-                    for (var i = 0; i < 4; i++) _item(context, i),
-                  ],
-                ),
+                  ),
+                  for (var i = 0; i < 4; i++) _item(context, i),
+                ],
               ),
             ),
           ),
@@ -83,9 +79,8 @@ class LayoutPrincipal extends StatelessWidget {
 
   Widget _item(BuildContext context, int indice) {
     final selecionado = indice == ativo;
-
     return Padding(
-      padding: EdgeInsets.only(bottom: 6),
+      padding: const EdgeInsets.only(bottom: 6),
       child: Material(
         color: selecionado ? Cores.petroleoEscuro : Colors.transparent,
         borderRadius: BorderRadius.circular(8),
@@ -112,9 +107,7 @@ class LayoutPrincipal extends StatelessWidget {
                   _rotulos[indice],
                   style: TextStyle(
                     color: selecionado ? Colors.white : Colors.white70,
-                    fontWeight: selecionado
-                        ? FontWeight.bold
-                        : FontWeight.normal,
+                    fontWeight: selecionado ? FontWeight.bold : FontWeight.normal,
                   ),
                 ),
               ],

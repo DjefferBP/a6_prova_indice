@@ -5,12 +5,7 @@ class Icone extends StatelessWidget {
   final Color cor;
   final double tamanho;
 
-  const Icone(
-    this.nome, {
-    super.key,
-    this.cor = Colors.white,
-    this.tamanho = 20,
-  });
+  const Icone(this.nome, {super.key, this.cor = Colors.white, this.tamanho = 20});
 
   @override
   Widget build(BuildContext context) {

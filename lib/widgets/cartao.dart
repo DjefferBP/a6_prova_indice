@@ -1,15 +1,17 @@
-import 'package:c2_djeffer/theme/cores.dart';
 import 'package:material_ui/material_ui.dart';
+
+import '../theme/cores.dart';
 
 class Cartao extends StatelessWidget {
   final Widget child;
   final EdgeInsets padding;
   final VoidCallback? onTap;
-  const new({
+
+  const Cartao({
     super.key,
     required this.child,
-    required this.padding,
-    required this.onTap,
+    this.padding = const EdgeInsets.all(16),
+    this.onTap,
   });
 
   @override
@@ -17,7 +19,7 @@ class Cartao extends StatelessWidget {
     return Material(
       color: Colors.white,
       shape: RoundedRectangleBorder(
-        borderRadius: BorderRadiusGeometry.circular(12),
+        borderRadius: BorderRadius.circular(12),
         side: const BorderSide(color: Cores.borda),
       ),
       clipBehavior: Clip.antiAlias,
@@ -31,7 +33,8 @@ class Cartao extends StatelessWidget {
 
 class Selo extends StatelessWidget {
   final String texto;
-  const new({super.key, required this.texto});
+
+  const Selo(this.texto, {super.key});
 
   @override
   Widget build(BuildContext context) {
