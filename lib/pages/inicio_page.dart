@@ -63,15 +63,20 @@ class _InicioPageState extends State<InicioPage> {
                     padding: const EdgeInsets.symmetric(horizontal: 6),
                     child: Cartao(
                       padding: const EdgeInsets.all(8),
-                      onTap: () =>
-                          irPara(context, AprenderPage(filtroInicial: sistema.id)),
+                      onTap: () => irPara(
+                        context,
+                        AprenderPage(filtroInicial: sistema.id),
+                      ),
                       child: Column(
                         children: [
                           AspectRatio(
                             aspectRatio: 1,
                             child: ClipRRect(
                               borderRadius: BorderRadius.circular(8),
-                              child: Image.asset(sistema.imagem, fit: BoxFit.cover),
+                              child: Image.asset(
+                                sistema.imagem,
+                                fit: BoxFit.cover,
+                              ),
                             ),
                           ),
                           const SizedBox(height: 8),
@@ -108,7 +113,6 @@ class _InicioPageState extends State<InicioPage> {
                 const SizedBox(width: 12),
                 Expanded(
                   child: SizedBox(
-                    height: 100,
                     child: Cartao(
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
@@ -116,7 +120,10 @@ class _InicioPageState extends State<InicioPage> {
                         children: [
                           const Icone('ranking', cor: Cores.teal),
                           const SizedBox(height: 6),
-                          const Text('Melhor resultado', style: Estilos.subtitulo),
+                          const Text(
+                            'Melhor resultado',
+                            style: Estilos.subtitulo,
+                          ),
                           Text(
                             _melhor == null ? 'Sem tentativas' : '$_melhor/80',
                             style: const TextStyle(

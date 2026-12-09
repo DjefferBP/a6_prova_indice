@@ -128,10 +128,20 @@ class _QuizPageState extends State<QuizPage> {
             onPressed: () => Navigator.of(contexto).pop(false),
             child: const Text('Cancelar'),
           ),
-          FilledButton(
-            style: FilledButton.styleFrom(backgroundColor: Cores.coral),
-            onPressed: () => Navigator.of(contexto).pop(true),
-            child: const Text('Sair'),
+          SizedBox(
+            height: 40,
+            child: ElevatedButton(
+              style: ElevatedButton.styleFrom(
+                backgroundColor: Cores.coral,
+                foregroundColor: Cores.fundo,
+                textStyle: TextStyle(fontWeight: FontWeight.bold),
+                shape: RoundedRectangleBorder(
+                  borderRadius: BorderRadius.circular(15),
+                ),
+              ),
+              onPressed: () => Navigator.of(contexto).pop(true),
+              child: const Text('Sair'),
+            ),
           ),
         ],
       ),
@@ -218,7 +228,9 @@ class _QuizPageState extends State<QuizPage> {
       children: [
         Row(
           children: [
-            const Expanded(child: Text('Quiz de anatomia', style: Estilos.titulo)),
+            const Expanded(
+              child: Text('Quiz de anatomia', style: Estilos.titulo),
+            ),
             Container(
               padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 6),
               decoration: BoxDecoration(
@@ -250,7 +262,7 @@ class _QuizPageState extends State<QuizPage> {
         LinearProgressIndicator(
           value: (_indice + 1) / _questoes.length,
           minHeight: 6,
-          color: Cores.coral,
+          color: Cores.textoSecundario,
           backgroundColor: Cores.borda,
           borderRadius: BorderRadius.circular(4),
         ),
@@ -287,7 +299,10 @@ class _QuizPageState extends State<QuizPage> {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text(questao.pergunta, style: Estilos.negrito.copyWith(fontSize: 18)),
+                    Text(
+                      questao.pergunta,
+                      style: Estilos.negrito.copyWith(fontSize: 18),
+                    ),
                     const SizedBox(height: 12),
                     for (var i = 0; i < questao.alternativas.length; i++)
                       _alternativa(questao, i),
@@ -303,7 +318,9 @@ class _QuizPageState extends State<QuizPage> {
                               child: Text(ultima ? 'Finalizar' : 'Próxima'),
                             )
                           : FilledButton(
-                              onPressed: _selecionada == null ? null : _responder,
+                              onPressed: _selecionada == null
+                                  ? null
+                                  : _responder,
                               child: const Text('Responder'),
                             ),
                     ),
@@ -341,13 +358,17 @@ class _QuizPageState extends State<QuizPage> {
         ),
         child: InkWell(
           borderRadius: BorderRadius.circular(8),
-          onTap: _confirmada ? null : () => setState(() => _selecionada = indice),
+          onTap: _confirmada
+              ? null
+              : () => setState(() => _selecionada = indice),
           child: Padding(
             padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
             child: Row(
               children: [
                 Icon(
-                  selecionada ? Icons.radio_button_checked : Icons.radio_button_unchecked,
+                  selecionada
+                      ? Icons.radio_button_checked
+                      : Icons.radio_button_unchecked,
                   size: 20,
                   color: selecionada ? Cores.teal : Cores.textoSecundario,
                 ),
@@ -356,7 +377,9 @@ class _QuizPageState extends State<QuizPage> {
                   child: Text(
                     '${_letras[indice]}) ${questao.alternativas[indice]}',
                     style: TextStyle(
-                      fontWeight: selecionada ? FontWeight.bold : FontWeight.normal,
+                      fontWeight: selecionada
+                          ? FontWeight.bold
+                          : FontWeight.normal,
                     ),
                   ),
                 ),
