@@ -1,0 +1,82 @@
+[
+  {
+    "id": "cranio",
+    "nome": "Crânio",
+    "sistema_id": "esqueletico",
+    "localizacao": "Cabeça",
+    "descricao": "Conjunto de ossos que envolve o encéfalo.",
+    "funcao": "Protege o encéfalo.",
+    "imagem": "assets/estruturas/cranio.png",
+    "imagem_cartao": "assets/estruturas/cranio_cartao.png"
+  },
+  {
+    "id": "femur",
+    "nome": "Fêmur",
+    "sistema_id": "esqueletico",
+    "localizacao": "Coxa",
+    "descricao": "Osso longo entre quadril e joelho.",
+    "funcao": "Sustenta parte do peso corporal e participa da locomoção.",
+    "imagem": "assets/estruturas/femur.png",
+    "imagem_cartao": "assets/estruturas/femur_cartao.png"
+  },
+  {
+    "id": "biceps_braquial",
+    "nome": "Bíceps braquial",
+    "sistema_id": "muscular",
+    "localizacao": "Parte anterior do braço",
+    "descricao": "Músculo que atua no cotovelo.",
+    "funcao": "Auxilia na flexão do cotovelo.",
+    "imagem": "assets/estruturas/biceps_braquial.png",
+    "imagem_cartao": "assets/estruturas/biceps_braquial_cartao.png"
+  },
+  {
+    "id": "quadriceps",
+    "nome": "Quadríceps",
+    "sistema_id": "muscular",
+    "localizacao": "Parte anterior da coxa",
+    "descricao": "Grupo de quatro músculos.",
+    "funcao": "Auxilia na extensão do joelho.",
+    "imagem": "assets/estruturas/quadriceps.png",
+    "imagem_cartao": "assets/estruturas/quadriceps_cartao.png"
+  },
+  {
+    "id": "coracao",
+    "nome": "Coração",
+    "sistema_id": "circulatorio",
+    "localizacao": "Tórax, entre os pulmões",
+    "descricao": "Órgão muscular.",
+    "funcao": "Impulsiona o sangue pelo organismo.",
+    "imagem": "assets/estruturas/coracao.png",
+    "imagem_cartao": "assets/estruturas/coracao_cartao.png"
+  },
+  {
+    "id": "aorta",
+    "nome": "Aorta",
+    "sistema_id": "circulatorio",
+    "localizacao": "Origina-se no coração e percorre tórax e abdome",
+    "descricao": "Grande artéria.",
+    "funcao": "Distribui sangue do coração para a circulação sistêmica.",
+    "imagem": "assets/estruturas/aorta.png",
+    "imagem_cartao": "assets/estruturas/aorta_cartao.png"
+  },
+  {
+    "id": "pulmoes",
+    "nome": "Pulmões",
+    "sistema_id": "respiratorio",
+    "localizacao": "Cavidade torácica",
+    "descricao": "Órgãos que contêm alvéolos.",
+    "funcao": "Realizam trocas gasosas.",
+    "imagem": "assets/estruturas/pulmoes.png",
+    "imagem_cartao": "assets/estruturas/pulmoes_cartao.png"
+  },
+  {
+    "id": "traqueia",
+    "nome": "Traqueia",
+    "sistema_id": "respiratorio",
+    "localizacao": "Pescoço e tórax",
+    "descricao": "Tubo que liga a laringe aos brônquios.",
+    "funcao": "Conduz o ar em direção aos brônquios.",
+    "imagem": "assets/estruturas/traqueia.png",
+    "imagem_cartao": "assets/estruturas/traqueia_cartao.png"
+  }
+]

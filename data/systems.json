@@ -1,0 +1,30 @@
+[
+  {
+    "id": "esqueletico",
+    "nome": "Esquelético",
+    "resumo": "Sustenta o corpo, protege órgãos e participa dos movimentos.",
+    "explicacao": "Sustenta o corpo, protege órgãos e participa dos movimentos.",
+    "imagem": "assets/sistemas/esqueletico.png"
+  },
+  {
+    "id": "muscular",
+    "nome": "Muscular",
+    "resumo": "Produz movimentos, ajuda a manter a postura e gera calor.",
+    "explicacao": "Produz movimentos, ajuda a manter a postura e gera calor.",
+    "imagem": "assets/sistemas/muscular.png"
+  },
+  {
+    "id": "circulatorio",
+    "nome": "Circulatório",
+    "resumo": "Transporta sangue, oxigênio e nutrientes pelo organismo.",
+    "explicacao": "Transporta sangue, oxigênio e nutrientes pelo organismo.",
+    "imagem": "assets/sistemas/circulatorio.png"
+  },
+  {
+    "id": "respiratorio",
+    "nome": "Respiratório",
+    "resumo": "Permite a entrada e saída de ar e as trocas gasosas.",
+    "explicacao": "Permite a entrada e saída de ar e as trocas gasosas.",
+    "imagem": "assets/sistemas/respiratorio.png"
+  }
+]

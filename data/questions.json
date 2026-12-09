@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "pergunta": "Qual estrutura protege o encéfalo?",
+    "alternativas": ["Fêmur", "Crânio", "Aorta", "Traqueia"],
+    "correta": 1,
+    "explicacao": "Crânio: protege o encéfalo.",
+    "imagem": "assets/estruturas/cranio.png"
+  },
+  {
+    "id": 2,
+    "pergunta": "Qual osso sustenta parte do peso corporal e participa da locomoção?",
+    "alternativas": ["Fêmur", "Crânio", "Aorta", "Traqueia"],
+    "correta": 0,
+    "explicacao": "Fêmur: sustenta parte do peso corporal e participa da locomoção.",
+    "imagem": "assets/estruturas/femur.png"
+  },
+  {
+    "id": 3,
+    "pergunta": "Qual músculo auxilia na flexão do cotovelo?",
+    "alternativas": ["Quadríceps", "Diafragma", "Bíceps braquial", "Coração"],
+    "correta": 2,
+    "explicacao": "Bíceps braquial: auxilia na flexão do cotovelo.",
+    "imagem": "assets/estruturas/biceps_braquial.png"
+  },
+  {
+    "id": 4,
+    "pergunta": "Qual grupo muscular auxilia na extensão do joelho?",
+    "alternativas": ["Bíceps braquial", "Quadríceps", "Diafragma", "Músculos do antebraço"],
+    "correta": 1,
+    "explicacao": "Quadríceps: auxilia na extensão do joelho.",
+    "imagem": "assets/estruturas/quadriceps.png"
+  },
+  {
+    "id": 5,
+    "pergunta": "Qual órgão impulsiona o sangue pelo organismo?",
+    "alternativas": ["Pulmões", "Estômago", "Fígado", "Coração"],
+    "correta": 3,
+    "explicacao": "Coração: impulsiona o sangue pelo organismo.",
+    "imagem": "assets/estruturas/coracao.png"
+  },
+  {
+    "id": 6,
+    "pergunta": "Qual estrutura distribui sangue do coração para a circulação sistêmica?",
+    "alternativas": ["Aorta", "Traqueia", "Fêmur", "Brônquios"],
+    "correta": 0,
+    "explicacao": "Aorta: distribui sangue do coração para a circulação sistêmica.",
+    "imagem": "assets/estruturas/aorta.png"
+  },
+  {
+    "id": 7,
+    "pergunta": "Quais órgãos realizam trocas gasosas?",
+    "alternativas": ["Rins", "Pulmões", "Intestinos", "Músculos"],
+    "correta": 1,
+    "explicacao": "Pulmões: realizam trocas gasosas.",
+    "imagem": "assets/estruturas/pulmoes.png"
+  },
+  {
+    "id": 8,
+    "pergunta": "Qual estrutura conduz o ar em direção aos brônquios?",
+    "alternativas": ["Aorta", "Esôfago", "Traqueia", "Fêmur"],
+    "correta": 2,
+    "explicacao": "Traqueia: conduz o ar em direção aos brônquios.",
+    "imagem": "assets/estruturas/traqueia.png"
+  }
+]
