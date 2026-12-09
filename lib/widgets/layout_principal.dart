@@ -56,7 +56,10 @@ class LayoutPrincipal extends StatelessWidget {
             child: SafeArea(
               right: false,
               child: ListView(
-                padding: const EdgeInsets.symmetric(vertical: 20, horizontal: 12),
+                padding: const EdgeInsets.symmetric(
+                  vertical: 20,
+                  horizontal: 12,
+                ),
                 children: [
                   Padding(
                     padding: const EdgeInsets.fromLTRB(4, 0, 4, 28),
@@ -101,13 +104,16 @@ class LayoutPrincipal extends StatelessWidget {
                   color: selecionado ? Cores.teal : Colors.transparent,
                 ),
                 const SizedBox(width: 12),
-                Icone(_icones[indice], tamanho: 18),
+                Icone(_icones[indice], tamanho: selecionado ? 24 : 18),
                 const SizedBox(width: 12),
                 Text(
                   _rotulos[indice],
                   style: TextStyle(
                     color: selecionado ? Colors.white : Colors.white70,
-                    fontWeight: selecionado ? FontWeight.bold : FontWeight.normal,
+                    fontWeight: selecionado
+                        ? FontWeight.bold
+                        : FontWeight.normal,
+                    fontSize: selecionado ? 18 : 15,
                   ),
                 ),
               ],
